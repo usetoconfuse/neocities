@@ -1,16 +1,3 @@
-#header {
-  display: flex;
-  flex-direction: column;
-  padding-bottom: 4.5px;
-}
-
-#header img {
-  max-height: 150px;
-  max-width: 100vw;
-  margin: auto;
-  padding-block: 4px;
-}
-
 #welcome-label {
   background-color: var(--label-green);
 }
