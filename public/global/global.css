@@ -54,6 +54,33 @@ p {
   align-items: center;
 }
 
+#main-content-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80vw;
+}
+
+#main-columns-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.column > div {
+  margin-block: 8px;
+  margin-inline: 4px;
+}
+
+.side-column {
+  width:20%;
+}
+
+#centre-column {
+  width:60%;
+}
+
 .frame div {
   display: flex;
   background-color: transparent;
@@ -77,6 +104,47 @@ p {
   padding-left: 8px;
   padding-right: 48px;
   font-size: 24px;
+}
+
+/* ================ STYLE COMPONENTS ================ */
+
+.marquee {
+  text-wrap: nowrap;
+  animation: marquee 4s linear infinite;
+  font-size: 24px;
+  background-color: var(--primary);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0px);
+  }
+  to {
+    transform: translateX(-324px);
+  }
+}
+
+#navigation-box {
+  padding-bottom: 4px;
+}
+
+#navigation-label {
+  background-color: var(--label-purple);
+}
+
+.nav-link {
+  display: inline-block;
+  margin-block: 0.2em;
+  padding-block: 0.1em;
+  width: 100%;
+  text-indent: 0.7em;
+  font-size: 24px;
+  color: var(--primary);
+  background-color: var(--secondary);
+}
+
+.nav-link:hover {
+  color: var(--tertiary);
 }
 
 /* ================ PIXEL CORNERS ================ */
