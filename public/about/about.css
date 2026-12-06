@@ -31,16 +31,15 @@
 }
 
 #island-bg {
-  min-width: 100% !important;
-  width: 100% !important;
-  min-height: 100% !important;
-  max-height: 70vh !important;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
 }
 
 #figure-body, #figure-eyes, #figure-eyes-background {
-  max-width: 70vw !important;
-  max-height: 50vh !important;
-  margin: auto;
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
 }
 
 #figure-body {
