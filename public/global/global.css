@@ -114,7 +114,7 @@ p {
   padding-bottom: 4.5px;
 }
 
-#header img {
+#header img, a {
   max-height: 150px;
   max-width: 100vw;
   margin: auto;
